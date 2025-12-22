@@ -1,0 +1,59 @@
+Manifest-Version: 1.0
+
+Name: AndroidManifest.xml
+SHA-256-Digest: qUsakI+2vKMQoYEiXQhB4JYB6U5IlKWgnTehjln/2LA=
+
+Name: classes.dex
+SHA-256-Digest: HMKBUyoq0gm1PZNnHYa3btL4onLWt33N6bykfodvqFk=
+
+Name: lib/arm64-v8a/libSystem.Globalization.Native.so
+SHA-256-Digest: XXZW/S+veOTu5KbgmkWtIbaAlmVsmbYaLKlAb+kzv1w=
+
+Name: lib/arm64-v8a/libSystem.IO.Compression.Native.so
+SHA-256-Digest: Ee8VG7rBvvtVxFFQsoxjWk5ZBBaQL9DYOXTbwDXrrrk=
+
+Name: lib/arm64-v8a/libSystem.Native.so
+SHA-256-Digest: KROtN6JHxyoMcol9Sgw2PSYmYxKw5Mdn1TCuWbWy2yA=
+
+Name: lib/arm64-v8a/libSystem.Security.Cryptography.Native.Android.so
+SHA-256-Digest: Ek7zh2Xe3JD5q01iCvGvUmSR8qtcCq7gCB5JK7MYNro=
+
+Name: lib/arm64-v8a/libarc.bin.so
+SHA-256-Digest: h7amCYvRQtzJsvf5S8AeqBOUE6U1tELXOzZ6EDlfH2U=
+
+Name: lib/arm64-v8a/libassemblies.arm64-v8a.blob.so
+SHA-256-Digest: cwzZMf0qa1E2oYa5iM/bj5E1PwHnbQRgTUhxwa8WOg8=
+
+Name: lib/arm64-v8a/libmono-component-marshal-ilgen.so
+SHA-256-Digest: kVNlUd1lw6+t1OzqKg+OnmLvwaf0EcXQyLPU7j9gO+0=
+
+Name: lib/arm64-v8a/libmonodroid.so
+SHA-256-Digest: m1h2vsKP/xHdsnlV0gQmZrfNtqp436a9FOlY6WoWxC8=
+
+Name: lib/arm64-v8a/libmonosgen-2.0.so
+SHA-256-Digest: 4NS6hu5Ddbd4AxqayLk0vM5BXyr7rmTC/k8BWxkDxRs=
+
+Name: lib/arm64-v8a/libopenal.so
+SHA-256-Digest: 2ezPTvLnnX8Zl4wk5f3yqWzSxCuMrqFZ1Tsc+bI8ZWM=
+
+Name: lib/arm64-v8a/libxamarin-app.so
+SHA-256-Digest: CI64mhYYcqJ4PRw3pf09anqEkSUx05EAoMh6DqPBD9M=
+
+Name: res/.DS_Store
+SHA-256-Digest: T8XJKPl1L5px20sGU3XQz/1Zmn+fiSzzJ8RTc7xg7cg=
+
+Name: res/drawable-xxhdpi/androidicon.png
+SHA-256-Digest: WcSdyN0zSQ1COQrO7eJm4KdQgsvmzuGNGDp1vzhcdI8=
+
+Name: res/drawable-xxhdpi/androidicontrial.png
+SHA-256-Digest: hVf762ciDjdh2fve3mORE3YLsh3z5foUyis6KAW5x3M=
+
+Name: res/drawable/androidicon.png
+SHA-256-Digest: y1QHUDuLUsZVtUy3pg+TQltcRxTUa96DWmIyXGXH6/U=
+
+Name: res/drawable/androidicontrial.png
+SHA-256-Digest: X25yT3n2qxziieQtP1WT/gkPsyYDzQ3IMG9LedbUY9c=
+
+Name: resources.arsc
+SHA-256-Digest: m+P/URHBATp5xTKKhQfulWdS1pMLmneAOFEZCCUA33M=
+

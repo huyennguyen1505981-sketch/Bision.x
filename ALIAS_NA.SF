@@ -1,0 +1,62 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android)
+SHA-256-Digest-Manifest: o2jK/OinpdkxB5DmLB1JzcoOoyMbdjF9x5VzTSjsRN4=
+X-Android-APK-Signed: 2, 3
+
+Name: AndroidManifest.xml
+SHA-256-Digest: SeWmprEz3D9Tm59aOjDEI/ZhlVBhR8+Ie2MH/gLpJE8=
+
+Name: classes.dex
+SHA-256-Digest: WJUL1/YScilBc40y9ZMvE033BZ6eMUnFadCz816MWw4=
+
+Name: lib/arm64-v8a/libSystem.Globalization.Native.so
+SHA-256-Digest: ry65Ec50nBF7wG837oC2nIwPRd9VAdp53uw12PFUUKA=
+
+Name: lib/arm64-v8a/libSystem.IO.Compression.Native.so
+SHA-256-Digest: rjmww/ob3JgW4jHSeooMKLyzyn9XolR9YNyvTBnfEpc=
+
+Name: lib/arm64-v8a/libSystem.Native.so
+SHA-256-Digest: qBF1cE13N+1Rxb2W3TkpPyMngWkNLlCjbnZq4HHsCyU=
+
+Name: lib/arm64-v8a/libSystem.Security.Cryptography.Native.Android.so
+SHA-256-Digest: lVMNNkdxVUIbTRHKwTOdlXsZxo1PF9GL94sDgkK4AFQ=
+
+Name: lib/arm64-v8a/libarc.bin.so
+SHA-256-Digest: e5XDk6ToSEBM+/tQmEFZvMtBLigFVQWS+9k0eE1s4Lg=
+
+Name: lib/arm64-v8a/libassemblies.arm64-v8a.blob.so
+SHA-256-Digest: 6dk+E2Qvd/hrNosE8JhcVI9JOda34YubnK17GOaA8jA=
+
+Name: lib/arm64-v8a/libmono-component-marshal-ilgen.so
+SHA-256-Digest: 7Eq1+d2soL34yWOS8DLYAswOhu/PL/+KLij1Ymf4HgY=
+
+Name: lib/arm64-v8a/libmonodroid.so
+SHA-256-Digest: emZcGsv1xzwZdp/h9HHtDT6b7w17azZYspqBqxma+Gg=
+
+Name: lib/arm64-v8a/libmonosgen-2.0.so
+SHA-256-Digest: Hsr1iz0/fuEdE4qv9/jjQHfN+sM2l0nCAjqejizYeRc=
+
+Name: lib/arm64-v8a/libopenal.so
+SHA-256-Digest: 8pMq/cGWUCR8FFyOQczNTm5+pKrbFKymdR0mUZdKTus=
+
+Name: lib/arm64-v8a/libxamarin-app.so
+SHA-256-Digest: gRN1FtT194gI9tgAbeU/oFGat717HNXHlfbUCzMyyRw=
+
+Name: res/.DS_Store
+SHA-256-Digest: XB46+uSzXIBAdYzQZs74Z7CPLac3rlaaUbkKgEanMrg=
+
+Name: res/drawable-xxhdpi/androidicon.png
+SHA-256-Digest: ngcCYS2sF7k4yz+ILOLxsRrVevjPUvG4tqXYWvH3t/w=
+
+Name: res/drawable-xxhdpi/androidicontrial.png
+SHA-256-Digest: So58iP83hmiic7LwQMv6fVpMniDhOR8W9MZsnDUgnNc=
+
+Name: res/drawable/androidicon.png
+SHA-256-Digest: 7Vvg+n5nogevR+hUa33XBci+TiXnTAAD9wrLAUeIkt8=
+
+Name: res/drawable/androidicontrial.png
+SHA-256-Digest: /Cwrbqi0onCM1Aa7hN03ywijInckupy+2Fek6uoxs/M=
+
+Name: resources.arsc
+SHA-256-Digest: RE3dbNMLdXgZZb4U2V/0/YW91GDVHwUXVxBo2i3qJ6k=
+
